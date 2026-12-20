@@ -1,0 +1,17 @@
+# Archivos temporales de Microsoft Office
+~$*.xlsx
+~$*.xlsm
+~$*.docx
+~$*.pptx
+*.laccdb
+*.ldb
+*.tmp
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos comprimidos o respaldos locales
+*.bak
+*.zip
